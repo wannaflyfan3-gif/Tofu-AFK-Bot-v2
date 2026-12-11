@@ -8,7 +8,7 @@
   "server": {
     "ip": "TofuHarmony.aternos.me",
     "port": 24279,
-    "version": "26.4 (61)"
+    "version": "26.4"
   },
   "position": {
     "enabled": true,
